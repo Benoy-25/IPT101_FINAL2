@@ -1,0 +1,6 @@
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\bin\Debug\VehicleDatabase.dacpac
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\bin\Debug\VehicleDatabase.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\bin\Debug\VehicleDatabase.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\obj\Debug\VehicleDatabase.sqlproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\obj\Debug\VehicleDatabase.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\VehicleDatabase\obj\Debug\VehicleDatabase.pdb

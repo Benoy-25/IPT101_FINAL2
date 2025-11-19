@@ -1,0 +1,52 @@
+﻿using System.Configuration;
+using System.Data;
+using System.Windows;
+using Microsoft.Extensions.Hosting;
+using System;
+using BenoyVehicleRegistration.HostBuilders;
+using BenoyVehicleRegistration.ViewModels;
+using BenoyVehicleRegistration.Views;
+using Microsoft.Extensions.DependencyInjection;
+using BenoyVehicleRegistration.Stores;
+
+namespace BenoyVehicleRegistration
+{
+	public partial class App : Application
+	{
+		private readonly IHost _host;
+
+		public App()
+		{
+			_host = Host.CreateDefaultBuilder()
+				.AddConfiguration()
+				.AddStores()
+				.AddViewModels()
+				.ConfigureServices((context, services) =>
+				{
+					services.AddSingleton<MainWindow>();
+				})
+				.Build();
+		}
+
+		protected override void OnStartup(StartupEventArgs e)
+		{
+			_host.Start();
+
+			var store = _host.Services.GetRequiredService<VehicleStore>();
+			var mainWindow = _host.Services.GetRequiredService<MainWindow>();
+			var mainVM = new MainWindowViewModel(store);
+			mainWindow.DataContext = mainVM;
+			mainWindow.Show();
+
+			base.OnStartup(e);
+		}
+
+		protected override async void OnExit(ExitEventArgs e)
+		{
+			await _host.StopAsync();
+			_host.Dispose();
+
+			base.OnExit(e);
+		}
+	}
+}

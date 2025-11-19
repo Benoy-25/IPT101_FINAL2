@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\bin\Debug\net9.0\Benoy.Domain.deps.json
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\bin\Debug\net9.0\Benoy.Domain.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\bin\Debug\net9.0\Benoy.Domain.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\refint\Benoy.Domain.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\Benoy.Domain.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Domain\obj\Debug\net9.0\ref\Benoy.Domain.dll

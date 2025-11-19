@@ -1,0 +1,17 @@
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Framework.deps.json
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Framework.runtimeconfig.json
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Framework.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Framework.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Domain.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\bin\Debug\net9.0\Benoy.Domain.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Fr.B4019A73.Up2Date
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\refint\Benoy.Framework.dll
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.pdb
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\Benoy.Framework.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\Hello\BenoyVehicleRegistration\Benoy.Framework\obj\Debug\net9.0\ref\Benoy.Framework.dll

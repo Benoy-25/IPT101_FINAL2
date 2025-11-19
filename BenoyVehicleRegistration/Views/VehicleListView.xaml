@@ -1,0 +1,49 @@
+﻿<UserControl x:Class="BenoyVehicleRegistration.Views.VehicleListView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Registered Vehicles"
+                   FontSize="18"
+                   FontWeight="Bold"
+                   Margin="0 0 0 10"/>
+
+        <DataGrid Grid.Row="1"
+                  ItemsSource="{Binding Vehicles}"
+                  SelectedItem="{Binding SelectedVehicle}"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Student ID" Binding="{Binding StudentId}" Width="120"/>
+                <DataGridTextColumn Header="Student Name" Binding="{Binding StudentName}" Width="170"/>
+                <DataGridTextColumn Header="Plate Number" Binding="{Binding PlateNumber}" Width="120"/>
+                <DataGridTextColumn Header="Vehicle Type" Binding="{Binding VehicleType}" Width="120"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0 10 0 0">
+            <Button Content="Add New"
+                    Height="32" Width="100" Margin="0 0 6 0"
+                    Command="{Binding AddVehicleCommand}"/>
+            
+            <Button Content="Edit"
+                    Height="32" Width="100" Margin="0 0 6 0"
+                    Command="{Binding EditVehicleCommand}"/>
+            
+            <Button Content="Delete"
+                    Height="32" Width="100"
+                    Command="{Binding DeleteVehicleCommand}"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
